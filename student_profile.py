@@ -1,0 +1,24 @@
+name = input("Enter student name: ")
+register_number = int(input("Enter register number: "))
+age = int(input("Enter age: "))
+department = input("Enter department: ")
+cgpa = float(input("Enter CGPA: "))
+
+scholarship_input = input("Scholarship eligible (True/False): ")
+scholarship = scholarship_input == "True"
+
+print("\n-------- STUDENT PROFILE --------")
+print("Student Name:", name)
+print("Register Number:", register_number)
+print("Age:", age)
+print("Department:", department)
+print("CGPA:", cgpa)
+print("Scholarship Eligible:", scholarship)
+
+print("\n-------- DATA TYPES --------")
+print("Name:", type(name))
+print("Register Number:", type(register_number))
+print("Age:", type(age))
+print("Department:", type(department))
+print("CGPA:", type(cgpa))
+print("Scholarship:", type(scholarship))
